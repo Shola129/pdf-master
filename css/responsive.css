@@ -1,0 +1,6 @@
+@media (max-width: 640px) {
+  .view { padding: var(--space-3); }
+  .card { padding: var(--space-4); }
+  .btn { width: 100%; }
+  .editor-toolbar button, .editor-toolbar select { font-size: .8rem; }
+}

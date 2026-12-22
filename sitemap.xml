@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://pdfmaster.example/</loc></url>
+  <url><loc>https://pdfmaster.example/#/editor</loc></url>
+  <url><loc>https://pdfmaster.example/#/reader</loc></url>
+  <url><loc>https://pdfmaster.example/#/txt</loc></url>
+  <url><loc>https://pdfmaster.example/#/image-to-pdf</loc></url>
+  <url><loc>https://pdfmaster.example/#/pdf-to-image</loc></url>
+  <url><loc>https://pdfmaster.example/#/merge</loc></url>
+  <url><loc>https://pdfmaster.example/#/split</loc></url>
+  <url><loc>https://pdfmaster.example/#/compress</loc></url>
+  <url><loc>https://pdfmaster.example/#/rotate</loc></url>
+  <url><loc>https://pdfmaster.example/#/watermark</loc></url>
+  <url><loc>https://pdfmaster.example/#/organize</loc></url>
+</urlset>

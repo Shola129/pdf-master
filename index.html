@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PDF Master — Write, Read, Convert & Manage PDFs Locally</title>
+<meta name="description" content="PDF Master is a local-first document workspace: write and save documents, read PDFs, convert TXT and images to PDF, merge, split, rotate and watermark PDFs — all in your browser.">
+<link rel="canonical" href="https://pdfmaster.example/">
+<meta property="og:title" content="PDF Master — Local-First Document Workspace">
+<meta property="og:description" content="Write, read, convert and manage PDFs in your browser. No account, no uploads.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/editor.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"PDF Master","applicationCategory":"ProductivityApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+</head>
+<body>
+<div id="app-shell">
+  <aside id="sidebar" class="sidebar"></aside>
+  <div class="main-wrap">
+    <header id="topbar" class="topbar"></header>
+    <main id="view" class="view"></main>
+  </div>
+</div>
+<div id="toast-container" class="toast-container" aria-live="polite"></div>
+<footer id="site-footer" class="site-footer"></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script>
+  if (window.pdfjsLib) {
+    window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+  }
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/tesseract.js@5.0.4/dist/tesseract.min.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
