@@ -13,9 +13,6 @@ export async function renderEditor(root, docId = null) {
       <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
         <input id="doc-title" class="input" style="max-width:360px;" value="${escapeHTML(doc.title)}" aria-label="Document title">
         <button id="save-now" class="btn btn--primary">Save</button>
-        <button id="export-pdf" class="btn">Export PDF</button>
-        <button id="export-txt" class="btn">Export TXT</button>
-        <button id="export-html" class="btn">Export HTML</button>
         <button id="print-doc" class="btn">Print</button>
       </div>
       <div class="editor-toolbar" id="editor-toolbar">
@@ -207,22 +204,22 @@ export async function renderEditor(root, docId = null) {
   });
 
   // Export handlers
-  root.querySelector('#export-txt').addEventListener('click', () => {
-    const text = canvas.innerText;
-    downloadText(text, `${titleInput.value.trim() || 'document'}.txt`);
-    toast('TXT downloaded.', 'success');
-  });
+  // root.querySelector('#export-txt').addEventListener('click', () => {
+  //   const text = canvas.innerText;
+  //   downloadText(text, `${titleInput.value.trim() || 'document'}.txt`);
+  //   toast('TXT downloaded.', 'success');
+  // });
 
-  root.querySelector('#export-html').addEventListener('click', () => {
-    const title = titleInput.value.trim() || 'Untitled';
-    const html = `<!DOCTYPE html><html><head><meta charset="utf-8"><title>${escapeHTML(title)}</title></head><body>${canvas.innerHTML}</body></html>`;
-    downloadText(html, `${title}.html`, 'text/html');
-    toast('HTML downloaded.', 'success');
-  });
+  // root.querySelector('#export-html').addEventListener('click', () => {
+  //   const title = titleInput.value.trim() || 'Untitled';
+  //   const html = `<!DOCTYPE html><html><head><meta charset="utf-8"><title>${escapeHTML(title)}</title></head><body>${canvas.innerHTML}</body></html>`;
+  //   downloadText(html, `${title}.html`, 'text/html');
+  //   toast('HTML downloaded.', 'success');
+  // });
 
-  root.querySelector('#export-pdf').addEventListener('click', () => {
-    exportAsPDF(titleInput.value.trim() || 'document', canvas);
-  });
+  // root.querySelector('#export-pdf').addEventListener('click', () => {
+  //   exportAsPDF(titleInput.value.trim() || 'document', canvas);
+  // });
 
   root.querySelector('#print-doc').addEventListener('click', () => {
     const title = titleInput.value.trim() || 'Untitled';
