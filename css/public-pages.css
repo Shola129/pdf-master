@@ -1,0 +1,25 @@
+body { min-height: 100vh; }
+.public-header { background: var(--bg-elev); border-bottom: 1px solid var(--border); }
+.public-header__inner { max-width: 960px; margin: 0 auto; min-height: 72px; padding: 12px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.public-brand { display: inline-flex; align-items: center; gap: 10px; color: var(--text); font-weight: 700; }
+.public-brand:hover { text-decoration: none; }
+.public-brand img { width: 40px; height: 40px; border-radius: 8px; }
+.public-brand b { color: var(--primary); }
+.public-header a { color: var(--text-muted); }
+.public-main { max-width: 960px; margin: 0 auto; padding: 48px 24px 64px; }
+.public-main h1 { margin-bottom: 8px; }
+.public-main h2 { margin-top: 32px; }
+.public-main ul { padding-left: 22px; }
+.public-main li { margin: 8px 0; }
+.public-lead { color: var(--text-muted); font-size: 1.05rem; }
+.public-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; }
+.legal-meta { color: var(--text-muted); font-size: .9rem; }
+.placeholder { color: var(--warning); font-weight: 700; }
+.public-footer { border-top: 1px solid var(--border); background: var(--bg-elev); color: var(--text-muted); }
+.public-footer__inner { max-width: 960px; margin: 0 auto; padding: 24px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+.public-footer nav { display: flex; gap: 16px; flex-wrap: wrap; }
+@media (max-width: 640px) {
+  .public-header__inner { align-items: flex-start; }
+  .public-main { padding: 32px 16px 48px; }
+  .public-footer__inner { padding: 24px 16px; }
+}

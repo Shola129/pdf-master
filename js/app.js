@@ -57,7 +57,10 @@ function renderSidebar() {
   const sidebar = document.getElementById('sidebar');
   const { route } = getRoute();
   sidebar.innerHTML = `
-    <a class="sidebar__brand" href="#/dashboard">PDF <span>Master</span></a>
+    <a class="sidebar__brand" href="#/dashboard" aria-label="PDF Master dashboard">
+      <img src="assets/images/branding/logo.svg" alt="" width="34" height="34">
+      <span class="sidebar__brand-name">PDF <b>Master</b></span>
+    </a>
     <nav class="sidebar__nav" aria-label="Main">
       ${NAV.map(n => `<a href="#/${n.id}" ${route === n.id ? 'aria-current="page"' : ''}>${n.label}</a>`).join('')}
     </nav>
@@ -88,7 +91,39 @@ function renderTopbar() {
 
 function initFooter() {
   const footer = document.getElementById('site-footer');
-  footer.innerHTML = `© ${new Date().getFullYear()} PDF Master · Local-first document workspace · <a href="#/dashboard">Dashboard</a>`;
+  footer.innerHTML = `
+    <div class="footer__inner">
+      <section class="footer__brand" aria-label="PDF Master">
+        <a class="footer__logo" href="#/dashboard">
+          <img src="assets/images/branding/logo.svg" alt="" width="40" height="40">
+          <span>PDF <b>Master</b></span>
+        </a>
+        <p>Write, read, convert and manage documents in a private, local-first workspace.</p>
+      </section>
+      <nav class="footer__nav" aria-label="Product">
+        <h2>Product</h2>
+        <a href="#/editor">Document Writer</a>
+        <a href="#/reader">PDF Reader</a>
+        <a href="#/merge">Merge PDF</a>
+        <a href="#/txt">TXT to PDF</a>
+      </nav>
+      <nav class="footer__nav" aria-label="Information">
+        <h2>Information</h2>
+        <a href="pages/about.html">About</a>
+        <a href="pages/contact.html">Contact</a>
+        <a href="pages/disclaimer.html">Disclaimer</a>
+      </nav>
+      <nav class="footer__nav" aria-label="Legal">
+        <h2>Legal</h2>
+        <a href="pages/privacy.html">Privacy Policy</a>
+        <a href="pages/terms.html">Terms of Service</a>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <span>© ${new Date().getFullYear()} PDF Master</span>
+      <span>Local-first document tools</span>
+    </div>
+  `;
 }
 
 async function renderDashboard(root) {

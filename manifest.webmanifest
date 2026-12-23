@@ -1,0 +1,17 @@
+{
+  "name": "PDF Master",
+  "short_name": "PDF Master",
+  "description": "A local-first document and PDF workspace.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b0f1a",
+  "theme_color": "#4f8cff",
+  "icons": [
+    {
+      "src": "assets/images/branding/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

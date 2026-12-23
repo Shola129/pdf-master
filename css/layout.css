@@ -4,8 +4,10 @@
   padding: var(--space-4); flex-shrink: 0;
   position: sticky; top: 0; height: 100vh; overflow-y: auto;
 }
-.sidebar__brand { font-weight: 700; font-size: 1.15rem; margin-bottom: var(--space-5); display: block; color: var(--text); }
-.sidebar__brand span { color: var(--primary); }
+.sidebar__brand { align-items: center; display: flex; gap: var(--space-2); font-size: 1.15rem; font-weight: 700; margin-bottom: var(--space-5); color: var(--text); }
+.sidebar__brand:hover { text-decoration: none; }
+.sidebar__brand img { border-radius: 8px; }
+.sidebar__brand-name b { color: var(--primary); }
 .sidebar__nav { display: flex; flex-direction: column; gap: var(--space-1); }
 .sidebar__nav a {
   padding: var(--space-2) var(--space-3); border-radius: var(--radius-sm);
@@ -24,10 +26,19 @@
 .topbar__actions { margin-left: auto; display: flex; gap: var(--space-2); align-items: center; }
 .view { padding: var(--space-5); max-width: var(--max-width); width: 100%; margin: 0 auto; flex: 1; }
 .site-footer {
-  border-top: 1px solid var(--border); background: var(--bg-elev);
-  padding: var(--space-4) var(--space-5); color: var(--text-muted); font-size: .9rem;
-  text-align: center;
+  border-top: 1px solid rgba(255,255,255,.12); background: #1d4ed8;
+  padding: var(--space-6) var(--space-5) var(--space-4); color: #dbeafe; font-size: .9rem;
 }
+.footer__inner { max-width: var(--max-width); margin: 0 auto; display: grid; grid-template-columns: 2fr repeat(3, 1fr); gap: var(--space-6); }
+.footer__logo { display: inline-flex; align-items: center; gap: var(--space-2); color: #fff; font-size: 1.1rem; font-weight: 700; }
+.footer__logo:hover { text-decoration: none; }
+.footer__logo img { border-radius: 8px; background: #fff; }
+.footer__brand p { max-width: 340px; margin: var(--space-3) 0 0; color: #bfdbfe; }
+.footer__nav { display: flex; flex-direction: column; gap: var(--space-2); }
+.footer__nav h2 { color: #fff; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; margin-bottom: var(--space-2); }
+.footer__nav a { color: #dbeafe; }
+.footer__nav a:hover, .footer__nav a:focus-visible { color: #fff; text-decoration: underline; }
+.footer__bottom { max-width: var(--max-width); margin: var(--space-5) auto 0; padding-top: var(--space-4); border-top: 1px solid rgba(255,255,255,.18); display: flex; justify-content: space-between; color: #bfdbfe; }
 @media (max-width: 900px) {
   .sidebar {
     position: fixed; left: 0; top: 0; z-index: 100;

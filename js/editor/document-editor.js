@@ -209,7 +209,7 @@ export async function renderEditor(root, docId = null) {
   //   downloadText(text, `${titleInput.value.trim() || 'document'}.txt`);
   //   toast('TXT downloaded.', 'success');
   // });
-
+ 
   // root.querySelector('#export-html').addEventListener('click', () => {
   //   const title = titleInput.value.trim() || 'Untitled';
   //   const html = `<!DOCTYPE html><html><head><meta charset="utf-8"><title>${escapeHTML(title)}</title></head><body>${canvas.innerHTML}</body></html>`;

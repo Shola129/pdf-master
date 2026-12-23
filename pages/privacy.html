@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy | PDF Master</title>
+  <meta name="description" content="Privacy Policy for PDF Master and its local document and PDF processing features.">
+  <link rel="canonical" href="https://pdfmaster.example/pages/privacy.html">
+  <link rel="icon" href="../assets/images/branding/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Privacy Policy | PDF Master">
+  <meta property="og:description" content="How PDF Master handles documents and privacy.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://pdfmaster.example/pages/privacy.html">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/public-pages.css">
+</head>
+<body>
+  <header class="public-header">
+    <div class="public-header__inner">
+      <a class="public-brand" href="../index.html"><img src="../assets/images/branding/logo.svg" alt=""><span>PDF <b>Master</b></span></a>
+      <a href="../index.html">Open application</a>
+    </div>
+  </header>
+  <main class="public-main">
+    <h1>Privacy Policy</h1>
+    <p class="legal-meta">Effective date: 23 December 2026 · Last updated: 23 December 2026</p>
+    <p class="public-lead">PDF Master is a local-first browser application. It does not require an account and does not provide a document upload service.</p>
+    <div class="public-card">
+      <h2>Information Collected</h2>
+      <p>The application does not collect or transmit document contents to a PDF Master server. The source code does not include an application analytics SDK or advertising SDK. PDF files, text, images and document data selected by you are processed in the browser.</p>
+
+      <h2>Information Stored on Your Device</h2>
+      <ul>
+        <li>Document titles and rich-text content are stored in browser IndexedDB under <code>pdfmaster_db</code>.</li>
+        <li>Your selected theme preference is stored in local storage.</li>
+        <li>Original PDF and image files remain available only while selected in the active browser session unless you choose to download or save a result.</li>
+      </ul>
+
+      <h2>Third-Party Services and Network Requests</h2>
+      <p>PDF Master loads PDF.js, PDF-Lib, jsPDF and Tesseract.js libraries from public CDNs. Loading these libraries can expose ordinary network information such as your IP address, browser type and request time to the relevant CDN providers. The application does not send your document contents to those providers through its own processing code.</p>
+      <p>Third-party library providers have their own privacy policies:</p>
+      <ul>
+        <li><a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare</a> — CDN provider for PDF.js and jsPDF library assets.</li>
+        <li><a href="https://www.jsdelivr.com/terms/privacy-policy" rel="noopener">jsDelivr</a> — CDN provider for Tesseract.js library assets.</li>
+      </ul>
+
+      <h2>Advertising and Analytics</h2>
+      <p>The interface contains advertisement placement slots, but no advertising SDK or ad network is configured in the current source code. No analytics SDK or tracking pixel is configured. Advertising providers may apply in a future version if they are explicitly integrated and disclosed here before activation.</p>
+
+      <h2>Cookies</h2>
+      <p>PDF Master itself does not set application cookies. CDN or browser-hosting providers may process network requests independently according to their own policies.</p>
+
+      <h2>Retention and Deletion</h2>
+      <p>Documents in IndexedDB remain on your device until you delete them in “My Documents” or clear this website’s browser data. Theme preferences remain until you change the theme or clear browser storage. If an operating system, browser or managed device automatically removes site data, that deletion is outside PDF Master’s control.</p>
+
+      <h2>Security</h2>
+      <p>The application uses browser APIs and local processing where supported. No method of browser storage or network transmission is guaranteed to be completely secure. Avoid using the application on an untrusted or shared device for sensitive documents, and keep the browser and device updated.</p>
+
+      <h2>Children's Privacy</h2>
+      <p>PDF Master is a general productivity application and is not directed to children. It does not knowingly collect personal information from children. If a parent or guardian believes information was provided to us directly, contact us using the details below.</p>
+
+      <h2>Your Choices and Rights</h2>
+      <p>You can delete saved documents, clear browser site data, block or restrict third-party network requests, and uninstall or remove the app. Requests relating to data retained outside the browser should be directed to <span class="placeholder">[SUPPORT EMAIL]</span>.</p>
+
+      <h2>Contact</h2>
+      <p>Privacy enquiries: <span class="placeholder">[SUPPORT EMAIL]</span><br>
+      Developer: <span class="placeholder">[COMPANY OR DEVELOPER NAME]</span><br>
+      Website: <span class="placeholder">[PRODUCTION DOMAIN]</span></p>
+    </div>
+  </main>
+  <footer class="public-footer"><div class="public-footer__inner"><span>© <span id="year"></span> PDF Master</span><nav><a href="terms.html">Terms</a><a href="disclaimer.html">Disclaimer</a><a href="../index.html">Application</a></nav></div></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

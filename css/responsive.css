@@ -4,3 +4,12 @@
   .btn { width: 100%; }
   .editor-toolbar button, .editor-toolbar select { font-size: .8rem; }
 }
+@media (max-width: 900px) {
+  .footer__inner { grid-template-columns: 1.5fr 1fr 1fr; }
+  .footer__brand { grid-column: 1 / -1; }
+}
+@media (max-width: 640px) {
+  .footer__inner { grid-template-columns: 1fr 1fr; gap: var(--space-5); }
+  .footer__brand { grid-column: 1 / -1; }
+  .footer__bottom { flex-direction: column; gap: var(--space-2); }
+}

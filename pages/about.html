@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About PDF Master</title>
+  <meta name="description" content="Learn about PDF Master's local-first document writer and PDF tools.">
+  <link rel="canonical" href="https://pdfmaster.example/pages/about.html">
+  <link rel="icon" href="../assets/images/branding/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/main.css"><link rel="stylesheet" href="../css/public-pages.css">
+</head>
+<body>
+  <header class="public-header"><div class="public-header__inner"><a class="public-brand" href="../index.html"><img src="../assets/images/branding/logo.svg" alt=""><span>PDF <b>Master</b></span></a><a href="../index.html">Open application</a></div></header>
+  <main class="public-main">
+    <h1>About PDF Master</h1>
+    <p class="public-lead">A practical browser workspace for everyday writing and PDF tasks.</p>
+    <div class="public-card">
+      <p>PDF Master combines a rich-text document writer, PDF reader, text and image conversion, and common PDF editing tools in one responsive interface.</p>
+      <h2>Implemented Features</h2>
+      <ul><li>Write and save documents locally</li><li>Read and search PDF documents</li><li>Convert TXT and images to PDF</li><li>Convert PDF pages to images</li><li>Merge, split, compress, rotate, watermark and organize PDFs</li></ul>
+      <h2>Privacy by Design</h2>
+      <p>Document processing is designed to happen in the browser. Saved documents use IndexedDB on the same device and browser. There is no account system or PDF Master document server in the current implementation.</p>
+      <p><a class="btn btn--primary" href="../index.html#/dashboard">Open PDF Master</a></p>
+    </div>
+  </main>
+  <footer class="public-footer"><div class="public-footer__inner"><span>© <span id="year"></span> PDF Master</span><nav><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="contact.html">Contact</a></nav></div></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
